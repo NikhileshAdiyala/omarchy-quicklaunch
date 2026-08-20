@@ -14,14 +14,14 @@ Put the apps you use every day one click away.
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/hotshotpotluckydragon/omarchy-quicklaunch.git --enable
+omarchy plugin add https://github.com/NikhileshAdiyala/omarchy-quicklaunch.git --enable
 ```
 
 That clones this repo into `~/.config/omarchy/plugins/hotshotpotluckydragon.quicklaunch/`
 and adds it to your bar. If you'd rather do it by hand:
 
 ```bash
-git clone https://github.com/hotshotpotluckydragon/omarchy-quicklaunch.git \
+git clone https://github.com/NikhileshAdiyala/omarchy-quicklaunch.git \
   ~/.config/omarchy/plugins/hotshotpotluckydragon.quicklaunch
 omarchy plugin enable hotshotpotluckydragon.quicklaunch left
 ```
