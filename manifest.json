@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "hotshotpotluckydragon.quicklaunch",
+  "name": "Quick Launch",
+  "version": "1.0.0",
+  "author": "hotshotpotluckydragon",
+  "description": "Four one-click launchers for the apps you use every day",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Quick Launch",
+    "description": "Four one-click launchers for the apps you use every day",
+    "category": "Productivity",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}
